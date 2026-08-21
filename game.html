@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus</title>
+
+    <link rel="stylesheet" href="vendors/css/normalize.css">   
+    <link rel="stylesheet" href="vendors/css/Grid.css">   
+    <link rel="stylesheet" href="vendors/css/ionicons.min.css"> 
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="row site-logo">
+        <img src="images/logo.png" class="logo">
+        <ul class="main-nav">
+            <li>
+                <a href="#" id="cart-icon">
+                    <i class="ion-android-cart"></i> 
+                    <span id="cart-count">0</span>
+                </a>
+            </li> 
+            <li>
+                <a href="index.html#sign">
+                    <i class="ion-android-person"></i>
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<!-- TOP BOX -->
+<div class="row">
+    <div class="row game-box">
+
+        <div class="col span-1-of-2">
+            <img id="game-image" class="banner">
+            <div id="game-rating" class="rating"></div>
+        </div>
+
+        <div class="col span-1-of-2 box">
+            <h2 id="game-title"></h2>
+            <p id="game-desc"></p>
+            <h3 id="game-price"></h3>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM BOX -->
+    <div class="row game-box">
+
+        <!-- LEFT SIDE (VIDEO + IMAGES) -->
+        <div class="col span-1-of-2 game-media">
+
+            <div class="video-container">
+                <div class="row video-container">
+                    <iframe id="game-video" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="image-gallery"></div>
+
+        </div>
+
+        <div class="col span-1-of-2 box flexfix">
+            <p id="game-specs"></p>
+        </div>
+
+    </div>
+</div>
+
+<!-- BUTTONS -->
+<a href="index.html" class="back-home btn btn-full">⬅ Back to Home</a>
+<a href="#" class="add-cart btn btn-full purchase">🛒 Add to Cart</a>
+
+<!-- FOOTER -->
+<footer class="game-footer">
+    <p>Copyright@Abhyudaya2026</p>
+</footer>
+<div id="preview">
+    <img id="preview-img">
+</div>
+
+
+<div id="cart-modal" class="cart-modal">
+    <div class="cart-box">
+        <h2>Your Cart</h2>
+            <ul id="cart-items"></ul>
+            <h3 id="cart-total">Total: $0</h3>
+            <button id="checkout-btn">Checkout</button>
+            <button id="close-cart">Close</button>
+    </div>
+</div>
+</body>
+<script src="game.js"></script>
+</html>
